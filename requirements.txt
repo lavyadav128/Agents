@@ -1,0 +1,15 @@
+streamlit
+sentence-transformers
+chromadb
+python-docx
+pdfplumber
+PyPDF2
+llama-cpp-python
+nltk
+numpy
+langchain
+langchain_community
+polars
+argostranslate
+# pip install huggingface_hub[hf_xet]
+# pip install translate
